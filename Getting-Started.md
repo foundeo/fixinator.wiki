@@ -23,3 +23,9 @@ You can set the API key by running the following command:
     box config set modules.fixinator.api_key=YOUR_API_KEY
 
 You can also set the API key by setting an environment variable named FIXINATOR_API_KEY
+
+## Scan Some Code
+
+Now use the fixinator command to scan some code:
+
+    box fixinator path=/some/folder
