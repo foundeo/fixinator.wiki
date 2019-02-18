@@ -1,1 +1,1 @@
-Welcome to the fixinator wiki!
+* [Getting Started Guide](https://github.com/foundeo/fixinator/wiki/Getting-Started)
