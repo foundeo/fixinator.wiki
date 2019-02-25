@@ -1,8 +1,14 @@
 ## Step 1 - Obtain an API Key
 
-Visit: [https://fixinator.app](https://fixinator.app) 
+Obtain an API Key by visiting: [https://fixinator.app](https://fixinator.app) 
 
 ## Step 2 - Download and Install Commandbox
+
+If you are on a Mac with homebrew, simply run the following:
+
+    brew install commandbox
+
+For Windows, Linux or Mac's without homebrew please follow the instructions below
 
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation)
 
