@@ -10,7 +10,7 @@ Visit: [https://fixinator.app](https://fixinator.app)
 
 ## Step 3 - Install the fixinator command
 
-First make sure you have an API key (visit [https://fixinator.app](https://fixinator.app) ), and have installed `box` (also know as CommandBox, see Step 2 for details).
+First make sure you have an API key (visit [https://fixinator.app](https://fixinator.app) ), and have installed `box` (also know as CommandBox, see Step 2 above for details).
 
 Install the `fixinator` commandbox command by running: 
 
