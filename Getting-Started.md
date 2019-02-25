@@ -1,14 +1,16 @@
-## Obtain an API Key
+## Step 1) Obtain an API Key
 
 Visit: [https://fixinator.app](https://fixinator.app) 
 
-## Download and Install Commandbox
+## Step 2) Download and Install Commandbox
 
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation)
 
 [Download](https://www.ortussolutions.com/products/commandbox#download)
 
-## Install the fixinator command
+## Step 3 Install the fixinator command
+
+First make sure you have an API key (visit [https://fixinator.app](https://fixinator.app) ), and have installed `box` (also know as CommandBox, see Step 2 for details).
 
 Install the `fixinator` commandbox command by running: 
 
