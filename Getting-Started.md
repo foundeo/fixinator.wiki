@@ -1,14 +1,14 @@
-## Step 1) Obtain an API Key
+## Step 1 - Obtain an API Key
 
 Visit: [https://fixinator.app](https://fixinator.app) 
 
-## Step 2) Download and Install Commandbox
+## Step 2 - Download and Install Commandbox
 
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation)
 
 [Download](https://www.ortussolutions.com/products/commandbox#download)
 
-## Step 3) Install the fixinator command
+## Step 3 - Install the fixinator command
 
 First make sure you have an API key (visit [https://fixinator.app](https://fixinator.app) ), and have installed `box` (also know as CommandBox, see Step 2 for details).
 
@@ -18,7 +18,7 @@ Install the `fixinator` commandbox command by running:
 
 in your Terminal or Command Prompt
 
-## Step 4) Set your API key 
+## Step 4 - Set your API key 
 
 You can set the API key by running the following command:
 
@@ -26,7 +26,7 @@ You can set the API key by running the following command:
 
 You can also set the API key by setting an environment variable named FIXINATOR_API_KEY
 
-## Step 5) Scan Some Code
+## Step 5 - Scan Some Code
 
 Now use the fixinator command to scan some code:
 
