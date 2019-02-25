@@ -4,17 +4,22 @@ Obtain an API Key by visiting: [https://fixinator.app](https://fixinator.app)
 
 ## Step 2 - Download and Install Commandbox
 
+### Mac Users
+
 If you are on a Mac with homebrew, simply run the following:
 
     brew install commandbox
 
-For Windows, Linux or Mac's without homebrew please follow the instructions below
+If you do not use homebrew please follow the next section
 
-[Installation Instructions](https://commandbox.ortusbooks.com/setup/installation)
+### Windows / Linux / Mac Users
 
-[Download](https://www.ortussolutions.com/products/commandbox#download)
+[Download](https://www.ortussolutions.com/products/commandbox#download) and install CommandBox. (
+[Installation Instructions](https://commandbox.ortusbooks.com/setup/installation))
 
-[What is CommandBox???](https://commandbox.ortusbooks.com/overview)
+### What is CommandBox?
+
+CommandBox is a command line tool for CFML developers it is very powerful, fixinator uses it to write a command line tool to run scans. [Learn More about CommandBox here.](https://commandbox.ortusbooks.com/overview)
 
 ## Step 3 - Install the fixinator command
 
