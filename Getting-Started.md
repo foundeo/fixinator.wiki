@@ -14,6 +14,8 @@ For Windows, Linux or Mac's without homebrew please follow the instructions belo
 
 [Download](https://www.ortussolutions.com/products/commandbox#download)
 
+[What is CommandBox???](https://commandbox.ortusbooks.com/overview)
+
 ## Step 3 - Install the fixinator command
 
 First make sure you have an API key (visit [https://fixinator.app](https://fixinator.app) ), and have installed `box` (also know as CommandBox, see Step 2 above for details).
