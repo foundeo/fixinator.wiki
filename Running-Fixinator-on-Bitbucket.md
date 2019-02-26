@@ -38,4 +38,10 @@ definitions:
     cache: ~/cache/
 ```
 
+## Example Bitbucket Repository
+
 Here is an [example repository](https://bitbucket.org/pfreitag/fixinator-example-pass/), and an [example pipeline result](https://bitbucket.org/pfreitag/fixinator-example-pass/addon/pipelines/home#!/results/4).
+
+## Pipeline Caching
+
+You may have noticed that the script makes use of pipeline caching, this will speed up your build time quite a bit, it will store a copy of commandbox in the cache so it doesn't need to initialize every time. You may occasionally want to delete the cache if the version of commandbox becomes out of date.
