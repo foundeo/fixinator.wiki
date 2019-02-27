@@ -10,9 +10,9 @@ If you are on a Mac with homebrew, simply run the following:
 
     brew install commandbox
 
-If you do not use homebrew please follow the next section
+If you do not use homebrew please follow the _Windows / Linux_ instructions below.
 
-### Windows / Linux / Mac Users
+### Windows / Linux
 
 [Download](https://www.ortussolutions.com/products/commandbox#download) and install CommandBox. (
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation))
