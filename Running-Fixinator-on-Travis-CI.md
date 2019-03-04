@@ -26,3 +26,15 @@ script:
 ```
 
 If any issue are found the travis build will fail. Here's an [example of a build that is failing](https://travis-ci.org/foundeo/cfml-security-training/builds/496707452) because it doesn't pass the Fixinator scan (it is a repository Foundeo uses for security training so it is full of holes).
+
+### Add a Fixinator Badge
+
+Please consider adding a fixinator badge to your repository README.
+
+Example:
+
+[![Scanned with Fixinator](https://fixinator.app/img/fixinator-badge.svg)](https://fixinator.app/)
+
+Markdown Code:
+
+    [![Scanned with Fixinator](https://fixinator.app/img/fixinator-badge.svg)](https://fixinator.app/)
