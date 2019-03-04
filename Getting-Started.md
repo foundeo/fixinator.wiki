@@ -47,4 +47,4 @@ Now use the fixinator command to scan some code:
 
 ## Tips
 
-You can just run `box` and then you will have a CommandBox shell, from there you can `cd` to a directory and run the `fixinator` command. It will be faster to keep the `box` shell open, rather than starting / stopping `box` each time you run a scan. 
+You can just run `box` or `box.exe` without any arguments and then you will have a CommandBox shell. From the `box` shell you can `cd` to a directory and run the `fixinator` command. It will be faster to keep the `box` shell open, rather than starting / stopping `box` each time you run a scan. 
