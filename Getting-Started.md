@@ -14,7 +14,7 @@ If you do not use homebrew please follow the _Windows / Linux_ instructions belo
 
 ### Windows / Linux
 
-[Download](https://www.ortussolutions.com/products/commandbox#download) and install CommandBox. (
+[Download](https://www.ortussolutions.com/products/commandbox#download) (`box.exe`) and add it to your system PATH. (
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation))
 
 ### What is CommandBox?
