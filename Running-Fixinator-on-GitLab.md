@@ -8,9 +8,6 @@
 ```
 image: java:8
 
-variables:
-  TEST_RUNNER_URI: "/run-test.cfm"
-
 before_script:
   - curl --location -o /tmp/box.zip https://www.ortussolutions.com/parent/download/commandbox/type/bin
   - unzip /tmp/box.zip -d /tmp/
