@@ -19,4 +19,4 @@ fixinator:
     - /tmp/box fixinator path=. confidence=high
 ```
 
-Here is an example repository [job result](https://gitlab.com/pfreitag/fixinator-example/-/jobs/175540288). 
+Here is an example GitLab repository [job result](https://gitlab.com/pfreitag/fixinator-example/-/jobs/175540288). 
