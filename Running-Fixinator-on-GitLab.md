@@ -1,5 +1,5 @@
 1. Go to your project page in GitLab
-2. Go to Settings and click on _CI / CD_ then click Expand on Environment Variables. Add your `FIXINATOR_API_KEY` value and turn on Protected (this prevents the key from being logged in the output).
+2. Go to Settings and click on _CI / CD_ then click Expand on Environment Variables. Add your `FIXINATOR_API_KEY` value and turn on Protected (this prevents the key from being logged in the output). You can get an API key [here](https://fixinator.app/).
 3. Click the _**Set up CI/CD**_ button (this is really just a shortcut for creating a file called `.gitlab-ci.yml`)
 4. Create the Build Script (see Example Build Script)
 
