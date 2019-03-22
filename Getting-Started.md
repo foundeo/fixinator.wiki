@@ -49,11 +49,19 @@ Now use the fixinator command to scan some code:
 
 **Getting more results**
 
-If you are not seeing many results, you can try changing the confidence level to `low`. Fixinator defaults to `high` confidence mode which means it will have a very low false positive rate, but it will also skip over issues it is less confident about. To run a scan with `low` confidence try this:
+If you are not seeing many results, you can try changing the `confidence` level to `low` or `medium`. Fixinator defaults to `high` confidence mode which means it will have a very low false positive rate, but it will also skip over issues it is less confident about. To run a scan with `low` confidence try this:
 
     box fixinator confidence=low path=/some/folder
 
 You should see more results.
+
+**Getting less results**
+
+If you are getting too many results you can try switching the `severity` mode to `high` or `medium`. The severity level defaults to `low` which means it will show issues which are `low`, `medium` or `high`. To see only `high` severity issues try this:
+
+    box fixinator severity=high path=/some/folder 
+
+You can also ignore files or folders by creating a `.fixinator.json` file. [Documentation](https://github.com/foundeo/fixinator/blob/master/README.md)
 
 **Keep box running**
 
