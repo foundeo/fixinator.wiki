@@ -2,7 +2,7 @@
 
 Obtain an API Key by visiting: [https://fixinator.app](https://fixinator.app) 
 
-## Step 2 - Download and Install Commandbox
+## Step 2 - Download and Install CommandBox
 
 ### Mac Users
 
@@ -47,9 +47,15 @@ Now use the fixinator command to scan some code:
 
 ## Tips
 
-If you are not seeing many results, you can try changing the confidence level to `low`, it defaults to `high` which means it will have a very low false positive rate, but it will also skip over issues it is less confident about. To run a scan with `low` confidence try this:
+**Getting more results**
+
+If you are not seeing many results, you can try changing the confidence level to `low`. Fixinator defaults to `high` confidence mode which means it will have a very low false positive rate, but it will also skip over issues it is less confident about. To run a scan with `low` confidence try this:
 
     box fixinator confidence=low path=/some/folder
+
+You should see more results.
+
+**Keep box running**
 
 You can just run `box` or `box.exe` without any arguments and then you will have a CommandBox shell. From the `box` shell you can `cd` to a directory and run the `fixinator` command. It will be faster to keep the `box` shell open, rather than starting / stopping `box` each time you run a scan. 
 
