@@ -43,8 +43,25 @@ You can also set the API key by setting an environment variable named FIXINATOR_
 
 Now use the fixinator command to scan some code:
 
-    box fixinator path=/some/folder
+    box fixinator /some/folder
 
 ## Tips
 
+If you are not seeing many results, you can try changing the confidence level to `low`, it defaults to `high` which means it will have a very low false positive rate, but it will also skip over issues it is less confident about. To run a scan with `low` confidence try this:
+
+    box fixinator confidence=low path=/some/folder
+
 You can just run `box` or `box.exe` without any arguments and then you will have a CommandBox shell. From the `box` shell you can `cd` to a directory and run the `fixinator` command. It will be faster to keep the `box` shell open, rather than starting / stopping `box` each time you run a scan. 
+
+
+
+## More Info
+
+Here are a few more guides you might find useful:
+
+* [How Does Fixinator Work](https://github.com/foundeo/fixinator/wiki/How-Does-Fixinator-Work) - details about how fixinator works.
+* **Continuous Integration Guides** - Run fixinator automatically whenever you commit code to your source control repository.
+    * [Running Fixinator on Bitbucket](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Bitbucket)
+    * [Running Fixinator on Travis-CI](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Travis-CI) (GitHub)
+    * [Running Fixinator on CircleCI](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-CircleCI) (GitHub or Bitbucket)
+    * [Running Fixinator on GitLab CI / CD](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-GitLab)
