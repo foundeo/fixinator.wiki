@@ -22,6 +22,8 @@ Unlike the client, the fixinator server is not open source. You can either use o
 
 No, the scanning is done in memory, so it is disposed of once the request completes. Further the Cloud Based server runs in an AWS Lambda serverless architecture. This means that the entire server instance your scan runs on is terminated / recycled / disposed of within an hour or so.  Sorry, no offense, but we don't want your code!
 
+The cloud based fixinator server always uses HTTPS allowing for encryption and perfect forward secrecy (depending on the JVM version/config). Further the TLS private key is managed by Amazon AWS Certificate Manager which utilizes best practices for key management and encryption.
+
 Because some organizations such as Government organizations may not allow any assets outside the internal network, we also allow you to run it on your own server - see below.  
 
 ### Can I run fixinator on my own server?
