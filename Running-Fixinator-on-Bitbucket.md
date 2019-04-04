@@ -31,7 +31,8 @@ pipelines:
           - test -e ~/cache/box || unzip ~/box.zip -d ~/cache/
           - chmod a+x ~/cache/box
           - ~/cache/box install fixinator
-          - ~/cache/box fixinator
+          - mkdir ./test-reports
+          - ~/cache/box fixinator path=. resultFile=./test-reports/fixinator-results.xml resultFormat=junit
 definitions:
   caches:
     commandbox: ~/.CommandBox/
