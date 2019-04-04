@@ -1,5 +1,7 @@
 Bitbucket has a notion of build pipelines, which can run every time you commit code to your bitbucket repository. We can easily create a pipeline to scan your code for vulnerabilities using Fixinator. 
 
+![Running Fixinator on BitBucket Pipelines](https://fixinator.app/img/demos/fixinator-bitbucket-pipeline-setup-compressed.gif "Running Fixinator on BitBucket Pipelines")
+
 ## Add your Fixinator API Key as a Pipeline Account Variable
 
 If you do not have a fixinator api key head over to [https://fixinator.app/](https://fixinator.app/) to obtain one.
