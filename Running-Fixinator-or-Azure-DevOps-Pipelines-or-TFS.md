@@ -40,3 +40,5 @@ Click on **Pipelines** from the navigation menu in Azure DevOps / TFS, then clic
 Click **Add** and add a variable called `FIXINATOR_API_KEY` then specify the value. Click the Lock icon to make it a secure variable.
 
 Select Save and Queue and your built will start running.
+
+![fixinator test results on Azure DevOps](https://fixinator.app/img/demos/fixinator-azure-devops-test-results.gif "Viewing Fixinator Results in Azure DevOps")
