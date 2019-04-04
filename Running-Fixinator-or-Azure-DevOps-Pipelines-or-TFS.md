@@ -27,6 +27,9 @@ steps:
   displayName: 'Fixinator Scan Results'
 ```
 
+After you commit this file, a Pipeline should be created for you.
+
+
 ## Step 2 - Add FIXINATOR_API_KEY Variable
 
 Click on **Pipelines** from the navigation menu in Azure DevOps / TFS, then click the *Edit* button. Click the hamburger menu next to the _Run_ button and select **Variables**
