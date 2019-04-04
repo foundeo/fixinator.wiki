@@ -1,5 +1,8 @@
 Instructions for running Fixinator automatically every time you commit code to an Azure DevOps Git repository or Microsoft Team Foundation Server (TFS). Azure DevOps also allows you to connect to any Git or Subversion repositories, and supports native integration for GitHub, BitBucket, Azure DevOps Repositories.
 
+![running fixinator on Azure DevOps](https://fixinator.app/img/demos/fixinator-azure-devops-compressed.gif "Setting up Fixinator to run in Azure DevOps")
+
+
 ## Step 1 - Create an azure-pipeline.yml file
 
 Add a file in the root of your repository called `azure-pipeline.yml`
