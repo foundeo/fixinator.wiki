@@ -21,6 +21,8 @@ steps:
     mkdir /tmp/results/
     /tmp/box fixinator path=. confidence=high resultFormat=junit resultFile=fixinator-results.xml failOnIssues=false
   displayName: 'Fixinator Scan'
+  env:
+      FIXINATOR_API_KEY: $(FIXINATOR_API_KEY)
 - task: PublishTestResults@2
   inputs:
     testResultsFormat: 'JUnit'
