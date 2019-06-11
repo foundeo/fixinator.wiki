@@ -19,6 +19,7 @@ version: 0.2
 phases:
   install:
     commands:
+      - yum install -y which
       - curl --location -o /tmp/box.zip https://www.ortussolutions.com/parent/download/commandbox/type/bin
       - unzip /tmp/box.zip -d /tmp/
       - chmod a+x /tmp/box
