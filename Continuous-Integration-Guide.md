@@ -1,4 +1,4 @@
-Setting up [Fixinator](https://fixinator.app/) to run every time code is committed to your CFML source code repository requires the use of a Continuous Integration (CI) tool. There are many tools to choose from and we've created instructions for many of the popular tools.
+Setting up [Fixinator](https://fixinator.app/) to scan your code for security issues every time code is committed to your ColdFusion / CFML source code repository requires the use of a Continuous Integration (CI) tool. There are many tools to choose from and we've created instructions for many of the popular tools.
 
 ## Selecting a CI Tool
 
@@ -15,4 +15,5 @@ Here are a few popular integrations, if your CI tool is not listed we'd be happy
 * [Running Fixinator on CircleCI](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-CircleCI) (GitHub or Bitbucket)
 * [Running Fixinator on GitLab CI / CD](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-GitLab)
 * [Running Fixinator on Azure DevOps or TFS](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-or-Azure-DevOps-Pipelines-or-TFS) (Any Git or Subversion Repository)
+* [Running Fixinator on AWS CodeBuild](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-AWS-CodeBuild)
 
