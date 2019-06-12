@@ -1,0 +1,61 @@
+There are many ways to configure Jenkins to run Fixinator, in this guide we will use a Jenkins Pipeline with a `Jenkinsfile` in the SCM.
+
+## Configure a FIXINATOR_API_KEY Credential
+
+Jenkins allows us to store the fixinator API key in a secure manner using its credential store. This prevents they key from being accidentally output in the build logs, and generally protects it as a secret.
+
+1. In the main Jenkins menu click on **Credentials**
+2. Next click on the Jenkins **(global)** scope
+3. Click **Add Credentials** from the left menu
+4. Under _Kind_ select **Secret text**
+5. Under _Secret_ paste in your Fixinator API Key
+6. Under _ID_ enter `FIXINATOR_API_KEY`
+7. Enter a description and click **OK**
+
+## Add a Jenkinsfile
+
+In the next step we will configure Jenkins to look for a file called `Jenkinsfile` in the root of your source code repository. This Jenkinsfile is designed to run on a linux / unix based executor, if you are running on a windows based executor you will need to change the `sh` lines to `bat` lines.
+
+Create a file called `Jenkinsfile` in the root of your source code repository with the following:
+
+```pipeline {
+    agent any
+    environment {
+        FIXINATOR_API_KEY     = credentials('FIXINATOR_API_KEY')
+        CI = 1
+    }
+    stages {
+        stage('Fixinator') {
+            steps {
+              sh 'if [ ! -f /tmp/box ]; then curl -L -o /tmp/box.zip https://www.ortussolutions.com/parent/download/commandbox/type/bin; fi'
+              sh 'if [ ! -f /tmp/box ]; then unzip /tmp/box.zip -d /tmp/; fi'
+              sh 'chmod a+x /tmp/box'
+              sh '/tmp/box install fixinator'
+              sh '/tmp/box fixinator path=. confidence=high resultFormat=junit resultFile=./fixinator-report.xml'
+            }
+        }
+    }
+    post {
+        always {
+            junit '**/fixinator-report.xml'
+        }
+    }
+}```
+
+## Create or modify a Pipeline 
+
+If you already have an existing pipeline you can use the following to merge into your existing pipeline, otherwise you can follow these steps to create a new pipeline.
+
+1. From the main Jenkins menu select **New Item**
+2. Enter a **Name**, and select **Pipeline** as the type
+3. Click on the Pipeline tab
+4. Under _Definition_ select **Pipeline script from SCM**
+5. Enter your Git or Subversion repository details
+6. Under _Script file_ make sure it says **Jenkinsfile**
+7. Click Save
+
+You should now have a working pipeline that executes Fixinator on your source code. Click the Build Now button to test it out.
+
+## Setup Build Triggers
+
+At this point you probably don't want to have to click Build Now every time you want your pipeline to run, you can set it up to run every time time code is committed, or on a scheduled basis.
