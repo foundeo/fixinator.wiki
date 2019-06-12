@@ -18,7 +18,8 @@ In the next step we will configure Jenkins to look for a file called `Jenkinsfil
 
 Create a file called `Jenkinsfile` in the root of your source code repository with the following:
 
-```pipeline {
+```
+pipeline {
     agent any
     environment {
         FIXINATOR_API_KEY     = credentials('FIXINATOR_API_KEY')
@@ -40,7 +41,8 @@ Create a file called `Jenkinsfile` in the root of your source code repository wi
             junit '**/fixinator-report.xml'
         }
     }
-}```
+}
+```
 
 ## Create or modify a Pipeline 
 
