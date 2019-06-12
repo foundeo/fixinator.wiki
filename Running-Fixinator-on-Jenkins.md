@@ -2,6 +2,8 @@ There are many ways to configure Jenkins to run Fixinator, in this guide we will
 
 ## Configure a FIXINATOR_API_KEY Credential
 
+> This step is not necessary if you are running the Fixinator Enterprise Edition to run the scan locally
+
 Jenkins allows us to store the fixinator API key in a secure manner using its credential store. This prevents they key from being accidentally output in the build logs, and generally protects it as a secret.
 
 1. In the main Jenkins menu click on **Credentials**
@@ -61,3 +63,42 @@ You should now have a working pipeline that executes Fixinator on your source co
 ## Setup Build Triggers
 
 At this point you probably don't want to have to click Build Now every time you want your pipeline to run, you can set it up to run every time time code is committed, or on a scheduled basis.
+
+## Fixinator Enterprise Edition
+
+If you want to run the enterprise edition to scan your code fully on your own servers, your `Jenkinsfile` may look like this:
+
+```
+pipeline {
+    agent any
+    environment {
+        FIXINATOR_API_KEY     = enterprise
+        CI = 1
+        FIXINATOR_API_URL = http://127.0.0.1:48443/scan/
+    }
+    stages {
+        stage('Fixinator') {
+            steps {
+              sh 'if [ ! -f /tmp/box ]; then curl -L -o /tmp/box.zip https://www.ortussolutions.com/parent/download/commandbox/type/bin; fi'
+              sh 'if [ ! -f /tmp/box ]; then unzip /tmp/box.zip -d /tmp/; fi'
+              sh 'chmod a+x /tmp/box'
+              sh 'if [ ! -f /tmp/fixinator-enterprise.zip ]; then curl -L -o /tmp/fixinator-enterprise.zip https://your-server.example.com/fixinator-enterprise.zip; fi'
+              sh 'if [ ! -f /tmp/fixinator-enterprise/]; mkdir /tmp/fixinator-enterprise/ ;fi'
+              sh 'if [ ! -f /tmp/fixinator-enterprise/version.txt ]; then unzip /tmp/fixinator-enterprise.zip -d /tmp/fixinator-enterprise/; fi
+              sh 'cd /tmp/fixinator-enterprise/app/'
+              sh '/tmp/box server start port=48443'
+              sh 'cd $WORKSPACE'
+              sh '/tmp/box install fixinator'
+              sh '/tmp/box fixinator path=. confidence=high resultFormat=junit resultFile=./fixinator-report.xml'
+              sh 'cd /tmp/fixinator-enterprise/app/'
+              sh '/tmp/box server stop'
+            }
+        }
+    }
+    post {
+        always {
+            junit '**/fixinator-report.xml'
+        }
+    }
+}
+```
