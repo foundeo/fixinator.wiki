@@ -1,6 +1,6 @@
 There are many ways to configure Jenkins to run Fixinator to scan your ColdFusion / CFML code for security vulnerabilities. In this guide we will use a Jenkins Pipeline with a `Jenkinsfile` in the SCM.
 
-![running fixinator on Jenkins](https://fixinator.app/img/demos/fixinator-jenkins-pipeline.gif "Setting up Fixinator to run in Jenkins Pipelines")
+![running fixinator on Jenkins](https://fixinator.app/img/demos/fixinator-jenkins-pipeline-small.gif "Setting up Fixinator to run in Jenkins Pipelines")
 
 ## Configure a FIXINATOR_API_KEY Credential
 
