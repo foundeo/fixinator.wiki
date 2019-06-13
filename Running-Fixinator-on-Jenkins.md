@@ -2,7 +2,7 @@ There are many ways to configure Jenkins to run Fixinator to scan your ColdFusio
 
 ![running fixinator on Jenkins](https://fixinator.app/img/demos/fixinator-jenkins-pipeline-small.gif "Setting up Fixinator to run in Jenkins Pipelines")
 
-Watch [_Running Fixinator on Jenkins_ on YouTube](https://www.youtube.com/watch?v=HNJpUtatrw8)
+🎥 Watch [_Running Fixinator on Jenkins_ on YouTube](https://www.youtube.com/watch?v=HNJpUtatrw8)
 
 ## Configure a FIXINATOR_API_KEY Credential
 
