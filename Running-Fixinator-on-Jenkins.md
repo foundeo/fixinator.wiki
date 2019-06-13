@@ -70,7 +70,7 @@ At this point you probably don't want to have to click Build Now every time you 
 
 ## Fixinator Enterprise Edition
 
-If you want to run the enterprise edition to scan your code fully on your own servers, your `Jenkinsfile` may look like this:
+If you want your scan to take place fully on your own servers without using the Fixinator Cloud based scanning API, then you need to use the _Enterprise Edition_ of Fixinator. It can run fully isolated without transmitting anything over the internet. Here is a sample `Jenkinsfile` for the Enterprise Edition:
 
 ```
 pipeline {
@@ -106,3 +106,5 @@ pipeline {
     }
 }
 ```
+
+Note that in this example it is reaching out to a local HTTPS server `https://your-server.example.com/fixinator-enterprise.zip` to fetch the enterprise edition. It is still calling out to the internet to download commandbox, and to install the latest fixinator command from ForgeBox (`box install fixinator`). It is possible avoid that if you are on an _air gapped_ network, by placing those assets on a server within your network as well. You can contact Foundeo Inc. for assistance on how to set that up.
