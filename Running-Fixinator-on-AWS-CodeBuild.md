@@ -30,3 +30,34 @@ phases:
       - /tmp/box fixinator path=. confidence=high
 ```
 
+## Example IAM Policy
+
+At this point you might be getting a permissions error because the _IAM Role_ that AWS CodeBuild is assuming does not have permission to access the parameter store, or the KMS key used to encrypt the parameter. Here is an example policy that you can attach to the IAM Role that AWS CodeBuild is using:
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "SSMFixinatorAPIKeyPolicy",
+            "Effect": "Allow",
+            "Action": "ssm:GetParameters",
+            "Resource": "arn:aws:ssm:us-east-1:1234567890:parameter/FIXINATOR_API_KEY"
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "kms:Decrypt"
+            ],
+            "Resource": [
+                "arn:aws:kms:us-east-1:1234567890:key/CMK"
+            ]
+        }
+    ]
+}
+``` 
+
+Note that you will need to change `us-east-1:1234567890` to whatever region that you are using, and your account id.
+
+This example assumes parameter store is using the CMK (Customer Master Key) for the AWS account to decrypt the parameter, if you are using a custom KMS key, then you simply need to use the appropriate ARN for the KSM key.  
+
