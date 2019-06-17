@@ -42,7 +42,7 @@ At this point you might be getting a permissions error because the _IAM Role_ th
             "Sid": "SSMFixinatorAPIKeyPolicy",
             "Effect": "Allow",
             "Action": "ssm:GetParameters",
-            "Resource": "arn:aws:ssm:us-east-1:1234567890:parameter/FIXINATOR_API_KEY"
+            "Resource": "arn:aws:ssm:us-east-1:1234567890:parameter/CodeBuild/FIXINATOR_API_KEY"
         },
         {
             "Effect": "Allow",
