@@ -18,6 +18,8 @@ In your TeamCity build setting for your project click on the **Add Build Step** 
     ~/box fixinator path=. resultFile=./fixinator-results.xml resultFormat=junit failOnIssues=false
     echo "##teamcity[importData type='junit' path='fixinator-results.xml']"
 
+The above script was tested and verified to work on the TeamCity `jetbrains/teamcity-minimal-agent:linux` agent. If you are running a Windows based agent slight modifications may need to be made.  
+
 ## Add Fixinator Environment Variables
 
 Go to the **Parameters** section of the _Build Settings_, click on the **Add new parameter** button.
