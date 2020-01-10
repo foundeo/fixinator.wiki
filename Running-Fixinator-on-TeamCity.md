@@ -5,8 +5,11 @@ Fixinator can be integrated into JetBrain's TeamCity CI/CD platform to scan your
 In your TeamCity build setting for your project click on the **Add Build Step** button. Use the following configuration:
 
 **Runner Type:** `Command Line`
+
 **Step Name:** `Fixinator Security Scan`
+
 **Run:** `Custom Script`
+
 **Custom Script:**
 
     echo "Running Fixinator!!!"
@@ -25,14 +28,19 @@ The above script was tested and verified to work on the TeamCity `jetbrains/team
 Go to the **Parameters** section of the _Build Settings_, click on the **Add new parameter** button.
 
 **Name:** `CI`
+
 **Kind:** `Environment Variable`
+
 **Value:** `true`
 
 Click **Save** and then **Add new parameter** again.
 
 **Name:** `FIXINATOR_API_KEY`
+
 **Kind:** `Environment Variable`
+
 **Value:** `YOUR-API-KEY`
+
 **Spec:** Click **Edit** and Specify **Type:** `Password`
 
 Click **Save**
