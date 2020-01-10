@@ -46,3 +46,5 @@ Click **Save** and then **Add new parameter** again.
 Click **Save**
 
 If you are running the Fixinator Enterprise Edition with your own scanning server, then you can specify an additional environment variable `FIXINATOR_API_URL` pointing to your fixinator enterprise server URL. If you do not specify the `FIXINATOR_API_URL` the code will be scanned using the Fixinator Cloud Scanning Service API.
+
+![Scan CFML Code for Security Issues with TeamCity](https://fixinator.app/img/demos/fixinator-teamcity.png)
