@@ -17,4 +17,5 @@ Here are a few popular integrations, if your CI tool is not listed we'd be happy
 * [Running Fixinator on Azure DevOps or TFS](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Azure-DevOps-Pipelines-or-TFS) (Any Git or Subversion Repository)
 * [Running Fixinator on AWS CodeBuild](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-AWS-CodeBuild) (GitHub, BitBucket or AWS CodeCommit)
 * [Running Fixinator on Jenkins](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Jenkins) (Any Git or Subversion Repository, Run Locally)
+* [Running Fixinator on TeamCity](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-TeamCity) (Run Locally any Git, Mercurial or Perforce repository)
 
