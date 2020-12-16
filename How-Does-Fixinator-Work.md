@@ -10,6 +10,10 @@ The fixinator client source code is fully open source and can be found [here](ht
 * Batches are sent to a Fixinator server
 * Results are aggregated and displayed in the cli or in a report file.
 
+## How many files can I scan with 1000 API Requests?
+
+If you have each scan request can contain up to 35 files, so the upper limit is 35,000 files scanned with 1000 API requests. However if you have a lot of large files, or you are only scanning one file at a time (and not an entire directory), the minimum number of files scanned with 1000 API requests is 1000 files. So with 1000 API requests you could scan anywhere from 1,000 to 35,000 files. 
+
 ## What does the Fixinator Server do?
 
 Unlike the client, the fixinator server is not open source. You can either use our Hosted / Cloud Based Fixinator  server or you can run the server on your own premises with an enterprise license. 
