@@ -17,6 +17,6 @@
 
 ### Watch a Video
 
-This video gives a demo of both Fixinator and FuseGuard: 
+This [video](https://www.youtube.com/watch?v=mnWBb6Mm_pY) gives a demo of both Fixinator and FuseGuard: 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mnWBb6Mm_pY/0.jpg)](https://www.youtube.com/watch?v=mnWBb6Mm_pY)
