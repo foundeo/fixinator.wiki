@@ -75,6 +75,7 @@ We are working on a native Windows and Mac GUI app called [Fixinator GUI](https:
 
 Here are a few more guides you might find useful:
 
+* [Video: Fixinator and FuseGuard](https://www.youtube.com/watch?v=mnWBb6Mm_pY) - this video is about an hour long and covers how to fix security vulnerabilities with Fixinator and how to block them with [FuseGuard](https://fuseguard.com/).
 * [How Does Fixinator Work](https://github.com/foundeo/fixinator/wiki/How-Does-Fixinator-Work) - details about how fixinator works.
 * **Continuous Integration Guides** - Run fixinator automatically whenever you commit code to your source control repository.
     * [Running Fixinator on Bitbucket](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Bitbucket)
