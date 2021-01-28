@@ -1,4 +1,5 @@
 * [Getting Started Guide](https://github.com/foundeo/fixinator/wiki/Getting-Started)
+* [Command Line Reference](https://github.com/foundeo/fixinator#command-line-arguments)
 * **[Continuous Integration](https://github.com/foundeo/fixinator/wiki/Continuous-Integration-Guide)** - Run fixinator automatically whenever you commit code to your source control repository.
     * [Running Fixinator on Bitbucket](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Bitbucket)
     * [Running Fixinator on Travis-CI](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Travis-CI) (GitHub)
