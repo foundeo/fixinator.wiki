@@ -14,3 +14,9 @@
     * [Running Fixinator on Jenkins](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Jenkins) (Any Git or Subversion Repository, Run Locally)
     * [Running Fixinator on TeamCity](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-TeamCity) (Run Locally any Git, Mercurial or Perforce repository)
 * [How Does Fixinator Work?](https://github.com/foundeo/fixinator/wiki/How-Does-Fixinator-Work)
+
+### Watch a Video
+
+This video shows how to use Fixinator and FuseGuard: 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mnWBb6Mm_pY/0.jpg)](https://www.youtube.com/watch?v=mnWBb6Mm_pY)
