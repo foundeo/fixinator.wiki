@@ -12,10 +12,14 @@ If you are on a Mac with homebrew, simply run the following:
 
 If you do not use homebrew please follow the _Windows / Linux_ instructions below.
 
-### Windows / Linux
+### Windows
 
-[Download](https://www.ortussolutions.com/products/commandbox#download) (`box.exe`) and add it to your system PATH (optional). (
-[Installation Instructions](https://commandbox.ortusbooks.com/setup/installation))
+[Download](https://www.ortussolutions.com/products/commandbox#download) (`box.exe`) and add it to your system PATH (recommended) or just double click <code>box.exe</code>. See the CommandBox
+[Installation Instructions](https://commandbox.ortusbooks.com/setup/installation) for details.
+
+### Linux
+
+Follow the CommandBox [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation) for linux.
 
 ### What is CommandBox?
 
