@@ -17,6 +17,6 @@
 
 ### Watch a Video
 
-This 1h [video](https://www.youtube.com/watch?v=mnWBb6Mm_pY) gives a demo of both Fixinator and FuseGuard. Coverage of Fixinator starts at [25m](https://youtu.be/mnWBb6Mm_pY?t=1524): 
+This 1h [video](https://www.youtube.com/watch?v=mnWBb6Mm_pY) gives a demo of both Fixinator and FuseGuard. Coverage of Fixinator starts around the [25 minute mark](https://youtu.be/mnWBb6Mm_pY?t=1524): 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/mnWBb6Mm_pY/0.jpg)](https://www.youtube.com/watch?v=mnWBb6Mm_pY)
