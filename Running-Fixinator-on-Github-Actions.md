@@ -11,6 +11,8 @@ You can create a repository level secret by going to your repository home page o
 
 **Tip:** Create an organizational level secret if you are going to be adding fixinator to more than one repository, then you can update it in one place as needed.  
 
+Once you have created the secret, it becomes available to your workflows scripts via the variable `${{ secrets.FIXINATOR_API_KEY }}`. Github Actions will protect the secret, and prevent it from being output in the build logs. 
+
 ## Running Fixinator on every commit
 
 In this example every time we push to the `main` branch fixinator runs. To enable this workflow on github actions, create a `.yml` file in the root of your repository in a folder `.github/workflows/` for example: `.github/workflows/fixinator.yml':
