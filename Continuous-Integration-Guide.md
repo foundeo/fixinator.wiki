@@ -2,7 +2,7 @@ Setting up [Fixinator](https://fixinator.app/) to scan your code for security is
 
 ## Selecting a CI Tool
 
-There are a few considerations when choosing a tool, in many cases your version control platform may have a CI tool built in. BitBucket provides Bitbucket Pipelines, GitLab has GitLab Pipelines, GitHub has Github Actions (in beta). Then there are CI tools that run standalone, examples include TravisCI, CircleCI, and Jenkins.
+There are a few considerations when choosing a tool, in many cases your version control platform may have a CI tool built in. BitBucket provides Bitbucket Pipelines, GitLab has GitLab Pipelines, GitHub has Github Actions. Then there are CI tools that run standalone, examples include TravisCI, CircleCI, and Jenkins.
 
 If you need to run CI on your own servers (not in the cloud) then you might consider using something like Jenkins or Microsoft Team Foundation Server (TFS).
 
