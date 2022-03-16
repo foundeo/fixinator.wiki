@@ -50,4 +50,13 @@ fixinator:
 
 Here is an example GitLab repository [job result](https://gitlab.com/pfreitag/fixinator-example/pipelines/67461413/security). 
 
-The 
+### Using a Windows Runner
+
+If you are using a windows GitLab CI runner, you can rewrite the `before_script` section to use powershell to download box.exe and install the fixinator client like this:
+
+```
+Invoke-WebRequest -PassThru -Uri https://www.ortussolutions.com/parent/download/commandbox/type/windows-jre64 -OutFile ~/box.zip
+Expand-Archive -Path ~/box.zip -DestinationPath ~/
+~/box install fixinator 
+```
+
