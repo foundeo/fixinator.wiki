@@ -50,6 +50,8 @@ fixinator:
 
 Here is an example GitLab repository [job result](https://gitlab.com/pfreitag/fixinator-example/pipelines/67461413/security). 
 
+Note: For SAST reports to show up on your GitLab Dashboard you must be on the GitLab _Ultimate_ Plan. It also works on Public Projects (but you wouldn't want to set your project to public, unless it is open source). If you don't want to upgrade, you should be able to get the Fixinator results to show up in the _tests_ tab by using JUnit, let us know if you'd like us to create an example for that.
+
 ### Using a Windows Runner
 
 If you are using a windows GitLab CI runner, you can rewrite the `before_script` section to use powershell to download box.exe and install the fixinator client like this:
