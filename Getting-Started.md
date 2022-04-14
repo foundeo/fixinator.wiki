@@ -71,6 +71,16 @@ You can also ignore files or folders by creating a `.fixinator.json` file. [Docu
 
 You can just run `box` or `box.exe` without any arguments and then you will have a CommandBox shell. From the `box` shell you can `cd` to a directory and run the `fixinator` command. It will be faster to keep the `box` shell open, rather than starting / stopping `box` each time you run a scan. 
 
+## Troubleshooting
+
+If you are getting the error:
+
+    Command "fixinator" cannot be resolved.
+
+Make sure you have run `box install fixinator`, and if you are still getting the error try running `box reload`.
+
+Any other issues, please don't hesitate to [contact us](https://foundeo.com/contact/) 
+
 ## Fixinator GUI
 
 We are working on a native Windows and Mac GUI app called [Fixinator GUI](https://github.com/foundeo/fixinator-gui/releases/latest). The commandbox fixinator command is the most stable way to use Fixinator right now, but if you'd like to try the GUI let us know how it works for you.
