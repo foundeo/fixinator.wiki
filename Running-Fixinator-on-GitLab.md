@@ -8,7 +8,7 @@ Want to Scan your CFML / ColdFusion code for security vulnerabilities with GitLa
 ## Example Build Script
 
 ```
-image: java:8
+image: openjdk:11
 
 before_script:
   - curl --location -o /tmp/box.zip https://www.ortussolutions.com/parent/download/commandbox/type/bin
@@ -30,7 +30,7 @@ You can configure fixinator in your GitLab pipeline to output results in the SAS
 To accomplish this we tell fixinator to write a report file which GitLab will pickup and process for us, here is an example pipeline:
 
 ```
-image: java:8
+image: openjdk:11
 
 before_script:
   - curl --location -o /tmp/box.zip https://www.ortussolutions.com/parent/download/commandbox/type/bin
