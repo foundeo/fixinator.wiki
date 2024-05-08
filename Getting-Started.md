@@ -1,6 +1,6 @@
 ## Step 1 - Obtain an API Key
 
-Obtain an API Key by visiting: [https://fixinator.app](https://fixinator.app) 
+Obtain an API Key by visiting: [https://fixinator.app/try/](https://fixinator.app/try/) 
 
 ## Step 2 - Download and Install CommandBox
 
