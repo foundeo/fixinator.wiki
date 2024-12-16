@@ -33,7 +33,7 @@ jobs:
       image: ghcr.io/foundeo/fixinator-docker/fixinator-docker:latest
     
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v4
     - name: Run Fixinator
       run: box fixinator
       env:
