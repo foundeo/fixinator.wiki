@@ -20,3 +20,11 @@ Here are a few popular integrations, if your CI tool is not listed we'd be happy
 * [Running Fixinator on CircleCI](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-CircleCI) (GitHub or Bitbucket)
 * [Running Fixinator on TeamCity](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-TeamCity) (Run Locally any Git, Mercurial or Perforce repository)
 
+## What if I don't use Version Control?
+
+You can still use some CI solutions even if you don't use version control (though we strongly recommend using version control). However the easiest way to run fixinator on an automated basis if you don't use version control is by setting up a scheduled task. See the next section for details on setting up the scheduled task.
+
+## Running Fixinator as a Scheduled Task
+
+You can download our [Fixinator Runner](https://github.com/foundeo/fixinator-runner) app and configure it scan your code and send you an email with a PDF report every day, week, month, quarter or whatever you prefer. 
+
