@@ -4,6 +4,12 @@ Obtain an API Key by visiting: [https://fixinator.app/try/](https://fixinator.ap
 
 ## Step 2 - Download and Install CommandBox
 
+### System Requirements
+
+- **Operating System:** Windows, Mac or Linux
+- **RAM**: 1GB
+- **Disk Space**: 1GB
+
 ### Mac Users
 
 If you are on a Mac with homebrew, simply run the following:
@@ -16,6 +22,8 @@ If you do not use homebrew please follow the _Windows / Linux_ instructions belo
 
 [Download](https://www.ortussolutions.com/products/commandbox#download) (`box.exe`) and add it to your system PATH (recommended) or just double click <code>box.exe</code>. See the CommandBox
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation) for details.
+
+Select the _No JRE_ version of commandbox if you already have Java installed on your computer. 
 
 ### Linux
 
@@ -81,9 +89,16 @@ Make sure you have run `box install fixinator`, and if you are still getting the
 
 Any other issues, please don't hesitate to [contact us](https://foundeo.com/contact/) 
 
-## Fixinator GUI
+## Fixinator Enterprise
 
-We are working on a native Windows and Mac GUI app called [Fixinator GUI](https://github.com/foundeo/fixinator-gui/releases/latest). The commandbox fixinator command is the most stable way to use Fixinator right now, but if you'd like to try the GUI let us know how it works for you.
+If you are an enterprise customer, login to your your Foundeo account and download the latest Fixinator Enterprise zip.
+
+Assuming your enterprise zip download was saved to `c:\fixinator\fixinator-enterprise-6.0.0.zip`, Run the following:
+
+    box install c:\fixinator\fixinator-enterprise-6.0.0.zip 
+
+Now the fixinator client will use your local copy of the Fixinator Enterprise Scanner, and it does not need to use our Cloud Scanning Server. You can also run Fixinator Enterprise as an API server, see `instructions.txt` in the zip file for setup instructions.
+
 
 ## More Info
 
