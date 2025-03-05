@@ -16,14 +16,14 @@ If you are on a Mac with homebrew, simply run the following:
 
     brew install commandbox
 
-If you do not use homebrew please follow the _Windows / Linux_ instructions below.
+If you do not use homebrew please follow the [CommandBox instructions](https://commandbox.ortusbooks.com/setup/installation).
 
 ### Windows
 
 [Download](https://www.ortussolutions.com/products/commandbox#download) (`box.exe`) and add it to your system PATH (recommended) or just double click <code>box.exe</code>. See the CommandBox
 [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation) for details.
 
-Select the _No JRE_ version of commandbox if you already have Java installed on your computer. 
+Select the _With JRE included_ version of commandbox if you do not already have Java installed on your computer. 
 
 ### Linux
 
