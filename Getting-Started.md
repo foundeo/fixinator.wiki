@@ -27,7 +27,7 @@ Select the _With JRE included_ version of commandbox if you do not already have 
 
 ### Linux
 
-Follow the CommandBox [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation) for linux.
+Follow the CommandBox [Installation Instructions](https://commandbox.ortusbooks.com/setup/installation) for linux. If you are using a CI platform, see our [Fixinator CI Guide](https://github.com/foundeo/fixinator/wiki/Continuous-Integration-Guide) for example pipeline scripts.
 
 ### What is CommandBox?
 
