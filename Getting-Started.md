@@ -51,6 +51,8 @@ You can set the API key by running the following command:
 
 You can also set the API key by setting an environment variable named FIXINATOR_API_KEY
 
+Note: If you have the enterprise version, you don't need to use an api key, see the _Fixinator Enterprise_ section below. 
+
 ## Step 5 - Scan Some Code
 
 Now use the fixinator command to scan some code:
