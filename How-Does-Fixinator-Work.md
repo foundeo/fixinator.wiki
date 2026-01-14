@@ -32,8 +32,10 @@ Because some organizations such as Government organizations may not allow any as
 
 ### Can I run fixinator on my own server?
 
-Yes, this requires an Enterprise License. 
+Yes, this requires a Fixinator Enterprise License. 
 
 ### What are the requirements for running Fixinator on my own server?
 
-Fixinator can run on Lucee 5+ or Adobe ColdFusion 2016, 2018+. It can run on any operating system that CF can run on (Windows, Linux, Mac, etc). There are no external dependencies or databases to setup, just drop a folder in a web root.
+Fixinator can run on Lucee 5+ or any supported version ColdFusion (2023, 2025, etc) supported by Adobe. It can run on any operating system that CF can run on (Windows, Linux, Mac, etc). There are no external dependencies or databases to setup, just drop a folder in a web root.
+
+The Fixinator Enterprise server does not require an internet or network connection it can run fully locally, even in an air-gapped environment. 
