@@ -30,7 +30,7 @@ jobs:
   fixinator:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/foundeo/fixinator-docker/fixinator-docker:latest
+      image: ghcr.io/foundeo/fixinator-docker/fixinator:latest
     
     steps:
     - uses: actions/checkout@v4
