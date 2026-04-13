@@ -3,7 +3,7 @@
     * [Command Line Reference](https://github.com/foundeo/fixinator#command-line-arguments)
     * [.fixinator.json Reference](https://github.com/foundeo/fixinator#fixinatorjson)
     * [Ignoring Issues in Code](https://github.com/foundeo/fixinator#ignoring-issues-in-code)
-    * [Environment Variables](https://github.com/foundeo/fixinator#fixinatorjson)https://github.com/foundeo/fixinator#environment-variables
+    * [Environment Variables](https://github.com/foundeo/fixinator#environment-variables)
 * **[Continuous Integration](https://github.com/foundeo/fixinator/wiki/Continuous-Integration-Guide)** - Run fixinator automatically whenever you commit code to your source control repository.
     * [Running Fixinator on Github Actions](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Github-Actions)
     * [Running Fixinator on Bitbucket](https://github.com/foundeo/fixinator/wiki/Running-Fixinator-on-Bitbucket)
