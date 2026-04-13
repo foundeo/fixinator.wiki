@@ -61,6 +61,10 @@ Now use the fixinator command to scan some code:
 
 ## Tips
 
+**CommandLine Arguments**
+
+Run `box help fixinator` to see a list of arguments, or view the [arguments list online here](https://github.com/foundeo/fixinator#command-line-arguments).
+
 **Getting more results**
 
 If you are not seeing many results, you can try changing the `confidence` level to `low` or `medium`. Fixinator defaults to `high` confidence mode which means it will have a very low false positive rate, but it will also skip over issues it is less confident about. To run a scan with `low` confidence try this:
@@ -75,7 +79,15 @@ If you are getting too many results you can try switching the `severity` mode to
 
     box fixinator severity=high path=/some/folder 
 
-You can also ignore files or folders by creating a `.fixinator.json` file. [Documentation](https://github.com/foundeo/fixinator/blob/master/README.md)
+You can also ignore files or folders by creating a `.fixinator.json` file or by using the `ignorePaths` command line argument. [Documentation](https://github.com/foundeo/fixinator/blob/master/README.md)
+
+**Compatibility Scans**
+
+Fixinator has the ability to run both security scans or compatibility scans. By default it runs a security scan, but you can run a compatibility scan by specifying the goals argument:
+
+    box fixinator path=/some/folder goals=compatibility
+
+You can run both compatibility and security at the same time by specifying both: `goals= security,compatibility` 
 
 **Keep box running**
 
